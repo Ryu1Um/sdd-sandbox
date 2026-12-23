@@ -44,3 +44,17 @@ application.yml
 bootstrap.yml
 logback-spring.xml
 .cursor
+
+## AI tools / OpenSpec ###
+# Claude Code — skills коммитим, чтобы команда делилась одинаковыми промптами
+# (если не хотите шарить — раскомментируйте .claude/skills/)
+# .claude/skills/
+
+# Дубль для универсального .agents — не нужен, игнорируем
+.agents/
+
+# Служебные маркеры OpenSpec
+.openspec-target
+
+# Cursor — не используем
+.cursor/
