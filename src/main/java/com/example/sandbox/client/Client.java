@@ -29,4 +29,7 @@ public class Client {
 
     @Column(length = 32)
     private String phone;
+
+    @Column(length = 2)
+    private String country;
 }
